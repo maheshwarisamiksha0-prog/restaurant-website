@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LASKA</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+
+<style>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* FULL BODY BACKGROUND */
+body {
+    font-family: 'Poppins', sans-serif;
+    color: white;
+    position: relative;
+
+    background: url('https://b.zmtcdn.com/data/pictures/8/21135198/691b5afc51273d9020641c4a0f63c899.jpg') no-repeat center center fixed;
+    background-size: cover;
+}
+
+/* DARK OVERLAY */
+body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+
+    background: rgba(0,0,0,0.7);
+    z-index: -1;
+}
+
+/* Navbar */
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 60px;
+}
+
+.logo {
+    font-weight: bold;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin-left: 25px;
+}
+
+nav ul li a {
+    color: #ccc;
+    text-decoration: none;
+}
+
+nav ul li a:hover {
+    color: #d4af37;
+}
+
+/* Sections */
+section {
+    padding: 80px 20px;
+    text-align: center;
+}
+
+/* HERO */
+.hero {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero h1 {
+    font-size: 70px;
+    font-family: 'Playfair Display', serif;
+}
+
+.hero h3 {
+    color: #d4af37;
+    margin: 10px 0;
+}
+
+.subtitle {
+    color: #ddd;
+    margin-bottom: 20px;
+}
+
+/* BUTTON */
+button {
+    background: #d4af37;
+    border: none;
+    padding: 12px 25px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #b8962e;
+}
+
+/* CHEF */
+.chef-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.chef-container img {
+    border-radius: 50%;
+}
+
+/* MENU */
+.menu-items {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.card {
+    background: rgba(0,0,0,0.6);
+    padding: 20px;
+    width: 250px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+/* REVIEWS */
+.review {
+    background: rgba(0,0,0,0.6);
+    margin: 10px auto;
+    padding: 15px;
+    max-width: 400px;
+    border-radius: 10px;
+}
+
+/* FORM */
+form {
+    max-width: 400px;
+    margin: auto;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: none;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #aaa;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">✨ LASKA</div>
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#reviews">Reviews</a></li>
+            <li><a href="#reserve">Reserve</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+    <div>
+        <p style="color:#d4af37;">EST. 2018</p>
+        <h1>LASKA</h1>
+        <h3>Fine Dining Experience</h3>
+        <p class="subtitle">Where culinary artistry meets warm hospitality</p>
+        <button onclick="scrollToReserve()">RESERVE A TABLE</button>
+    </div>
+</section>
+
+<!-- CHEF -->
+<section id="chef">
+    <h2>Meet Our Chef</h2>
+    <div class="chef-container">
+        <img src="https://images.stockcake.com/public/e/c/9/ec99397d-f907-4b71-b645-479318f7c71e_large/chef-serving-food-stockcake.jpg" width="200" height="200">
+        <div>
+            <h3>Chef Luca Moretti</h3>
+            <p>With over 15 years of experience Our chef is a master of culinary artistry, blending passion with innovation in every dish.
+With years of experience and a love for fine ingredients, each creation is crafted to delight your taste buds.
+Every plate we serve is a perfect harmony of flavor, elegance, and unforgettable dining experience.
+.</p>
+        </div>
+    </div>
+</section>
+
+<!-- MENU -->
+<section id="menu">
+    <h2>Our Menu</h2>
+    <div class="menu-items">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092" width="200" height="200">
+            <h3>Pasta</h3>
+            <p>Delicious creamy pasta</p>
+            <span>₹299</span>
+        </div>
+
+        <div class="card">
+            <img src="https://images.pexels.com/photos/19130144/pexels-photo-19130144.png" width="200" height="200">
+            <h3>Pizza</h3>
+            <p>Cheesy loaded pizza</p>
+            <span>₹399</span>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1550304943-4f24f54ddde9" width="200" height="200">
+            <h3>Salad</h3>
+            <p>Fresh healthy salad</p>
+            <span>₹199</span>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b" width="200" height="200">
+            <h3>Dessert</h3>
+            <p>Sweet tasty dessert</p>
+            <span>₹149</span>
+        </div>
+		<div class="card">
+            <img src="https://staticcookist.akamaized.net/wp-content/uploads/sites/22/2025/05/clubsandwich.jpg" width="200" height="200">
+            <h3>Sandwich</h3>
+            <p>Delicious sandwich</p>
+            <span>₹199</span>
+        </div>
+		<div class="card">
+            <img src="https://recipesblob.azureedge.net/assets/c8f69e58cfc5442e856f28d1f197de4f/1272x764/maharaja-burger.webp" width="200" height="200">
+            <h3>Burger</h3>
+            <p>cheesy burger</p>
+            <span>₹199</span>
+        </div>
+		<div class="card">
+            <img src="https://crownful.s3.amazonaws.com/recipe/6c46024a2d6a4a6499c5a1a62d8cdd5b.png" width="200" height="200">
+            <h3>Fries</h3>
+            <p>crispy fries</p>
+            <span>₹99</span>
+        </div>
+		<div class="card">
+            <img src="https://static.toiimg.com/thumb/75356205.cms?imgsize=1503855&width=800&height=800" width="200" height="200">
+            <h3>Noodles</h3>
+            <p>tasty noodles</p>
+            <span>₹99</span>
+        </div>
+		
+		
+
+		<div class="card">
+            <img src="https://www.heinens.com/content/uploads/2022/05/Mocha-Iced-Coffee-with-Vanilla-Cold-Foam-800x550-1.jpg" width="200" height="200">
+            <h3>Cold Coffee</h3>
+            <p>tasty coffee</p>
+            <span>₹199</span>
+        </div>
+		<div class="card">
+            <img src="https://static.vecteezy.com/system/resources/thumbnails/029/283/229/small/a-front-view-fresh-fruit-cocktails-with-fresh-fruit-slices-ice-cooling-on-blue-drink-juice-co-free-photo.jpg" width="200" height="200">
+            <h3>Juice</h3>
+            <p>cold juice</p>
+            <span>₹199</span>
+        </div>
+		<div class="card">
+            <img src="https://blog.haskells.com/hubfs/AdobeStock_63693451-1.jpeg" width="200" height="200">
+            <h3>Cocktail</h3>
+            <p>mojito</p>
+            <span>₹199</span>
+        </div>
+
+    </div>
+</section>
+
+<!-- REVIEWS -->
+<section id="reviews">
+    <h2>Customer Reviews</h2>
+    <div class="review">⭐ "Amazing food and ambience!"</div>
+    <div class="review">⭐ "Best dining experience ever."</div>
+</section>
+
+<!-- RESERVE -->
+<section id="reserve">
+    <h2>Reserve a Table</h2>
+    <form onsubmit="return validateForm()">
+        <input type="text" id="name" placeholder="Your Name">
+        <input type="email" id="email" placeholder="Email">
+        <input type="date" id="date">
+        <textarea placeholder="Message"></textarea>
+        <button type="submit">Book Now</button>
+    </form>
+</section>
+
+<footer>
+    © 2026 Laska | All Rights Reserved
+</footer>
+
+<script>
+function scrollToReserve() {
+    document.getElementById("reserve").scrollIntoView({behavior: "smooth"});
+}
+
+function validateForm() {
+    let name = document.getElementById("name").value;
+    let email = document.getElementById("email").value;
+
+    if(name === "" || email === "") {
+        alert("Please fill all required fields!");
+        return false;
+    }
+
+    alert("Reservation Successful!");
+    return true;
+}
+</script>
+
+</body>
+</html>
